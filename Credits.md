@@ -1,4 +1,4 @@
-# **Credits**
+# Credits
 
 Below are all the resources used to create Pixel Graphics Video Player.
 
